@@ -1,0 +1,13 @@
+{
+  "optimizer": "adamw",
+  "lr": 0.0003,
+  "seed": 0,
+  "epochs": 15,
+  "schedule_epochs": 100,
+  "batch_size": 128,
+  "weight_decay": 0.01,
+  "beta1": 0.9,
+  "beta2": 0.95,
+  "muon_momentum": 0.95,
+  "muon_inner_wd": 0.01
+}
